@@ -14,10 +14,10 @@
 ## 🖼️ 功能预览
 
 <p align="center">
-  <img src="screenshots/00-feature-banner.png" alt="骡马功能预览：边下边播、多任务、小窗播放、后台下载、历史记录" width="100%" />
+  <img src="screenshots/00-feature-banner.png" alt="骡马功能预览：边下边播、多任务、小窗播放、后台下载、历史记录、全局 Trackers" width="100%" />
 </p>
 
-<p align="center"><sub>边下边播 · 多任务并行 · 小窗播放 · 后台下载 · 历史记录</sub></p>
+<p align="center"><sub>边下边播 · 多任务并行 · 小窗播放 · 后台下载 · 历史记录 · 全局 Trackers</sub></p>
 
 ---
 
